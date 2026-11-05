@@ -2,7 +2,7 @@
 # Official worker-comfyui 5.10.0 (CUDA 12.8 for Blackwell GPUs), with ComfyUI moved to the
 # commit that ran H3 on 2026-11-05, video outputs written to the network volume, and the
 # volume model layout extended (diffusion_models, text_encoders, latent_upscale_models).
-FROM runpod/worker-comfyui:5.10.0-base-cuda12.8.1
+FROM docker.io/runpod/worker-comfyui:5.10.0-base-cuda12.8.1
 
 ARG COMFYUI_COMMIT=7ad7adb
 RUN git clone --filter=blob:none https://github.com/Comfy-Org/ComfyUI.git /tmp/ComfyUI \
